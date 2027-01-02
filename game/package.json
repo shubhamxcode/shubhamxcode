@@ -1,0 +1,13 @@
+{
+  "name": "shubham-world",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2021 --loader:.json=json --outfile=../play/game.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --loader:.json=json --outfile=../play/game.js --servedir=.. --watch"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
