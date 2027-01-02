@@ -7,11 +7,13 @@
   <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/key-email.svg" height="50" alt="Email" /></a>
 </p>
 
-I'm a full stack and AI engineer from India with 2.5+ years of experience. I build with React, Next.js, TypeScript and Node.js, and lately a lot of my work is AI agents, RAG and voice. Right now I'm building **[Ella](https://heyyella.com)**, a macOS voice assistant that understands what's on your screen and takes over boring tasks for you.
+<p align="center">
+  <img src="assets/fact-years.svg" width="272" alt="2.5+ years building full stack and AI products" />
+  <a href="https://heyyella.com"><img src="assets/fact-now.svg" width="272" alt="Ella is what I am building now, a voice assistant for macOS" /></a>
+  <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/fact-open.svg" width="272" alt="Open to full time full stack and AI roles" /></a>
+</p>
 
-**Open to full time full stack and AI roles.**
-
-## Projects
+<img src="assets/title-projects.svg" width="100%" alt="Projects" />
 
 <p align="center">
   <a href="https://heyyella.com"><img src="assets/ella.svg" width="410" alt="Ella, a voice assistant for macOS" /></a>
@@ -20,35 +22,61 @@ I'm a full stack and AI engineer from India with 2.5+ years of experience. I bui
   <a href="https://www.notifyrr.xyz"><img src="assets/notifyrr.svg" width="410" alt="Notifyrr, AI powered website monitoring" /></a>
 </p>
 
-- **Ella** talks in Hindi and English, summarises Gmail and drafts replies, points things out on your screen, and controls Mac apps. [Website](https://heyyella.com)
-- **PaperX** gives you ₹10 lakh of virtual money, live NSE and BSE data, and an AI mentor that reviews your trades. [Website](https://www.paperx.xyz) · [Code](https://github.com/shubhamxcode/paperx)
-- **ReviewIQ** reads a pull request in context using vector embeddings, then flags issues and suggests fixes. [Website](https://www.reviewiq.tech) · [Code](https://github.com/shubhamxcode/ReviewIQ)
-- **Notifyrr** watches webpages for price drops, tickets and new jobs, using Playwright and Gemini. [Website](https://www.notifyrr.xyz) · [Code](https://github.com/shubhamxcode/Notifyrr)
+<p align="center">
+  <a href="https://github.com/shubhamxcode/paperx"><img src="assets/key-code-paperx.svg" height="44" alt="PaperX code" /></a>
+  <a href="https://github.com/shubhamxcode/ReviewIQ"><img src="assets/key-code-reviewiq.svg" height="44" alt="ReviewIQ code" /></a>
+  <a href="https://github.com/shubhamxcode/Notifyrr"><img src="assets/key-code-notifyrr.svg" height="44" alt="Notifyrr code" /></a>
+</p>
 
-## Experience
+<img src="assets/experience.svg" width="100%" alt="Experience: AshnaAI, then AdsFlicker, then RedCircle" />
 
-**Full Stack Engineer, [RedCircle](https://www.redcircle.lol/home)** · Dec 2025 to Dec 2026<br />
-Built a platform that turns Reddit and X posts into tradable tokens on Solana, from token creation and trading to the APIs behind it.
+<p align="center">
+  <a href="https://www.redcircle.lol/home"><img src="assets/job-redcircle.svg" width="410" alt="RedCircle, Full Stack Engineer, Dec 2025 to Dec 2026" /></a>
+  <a href="https://adsflicker.com"><img src="assets/job-adsflicker.svg" width="410" alt="AdsFlicker, Full Stack Engineer, Nov 2024 to Nov 2025" /></a>
+  <a href="https://www.ashna.ai"><img src="assets/job-ashnaai.svg" width="410" alt="AshnaAI, Full Stack Intern, May 2024 to Oct 2024" /></a>
+  <img src="assets/degree.svg" width="410" alt="B.Tech in Information Technology, Noida Institute of Engineering and Technology, graduating May 2027" />
+</p>
 
-**Full Stack Engineer, [AdsFlicker](https://adsflicker.com)** · Nov 2024 to Nov 2025<br />
-Built campaign management, tracking and reporting for an ad platform, plus AI ad copy suggestions and performance summaries.
+<img src="assets/title-stack.svg" width="100%" alt="Stack" />
 
-**Full Stack Intern, [AshnaAI](https://www.ashna.ai)** · May 2024 to Oct 2024<br />
-Built the platform UI in Next.js and TypeScript with reusable components and REST APIs.
-
-B.Tech in Information Technology, Noida Institute of Engineering and Technology, graduating May 2027.
-
-## Stack
-
-**Languages:** TypeScript, JavaScript, Python, Rust, Swift<br />
-**Frontend:** React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI<br />
-**Backend:** Node.js, Express, REST, GraphQL, WebSockets<br />
-**AI:** agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude<br />
-**Data and cloud:** PostgreSQL, MongoDB, Redis, Supabase, AWS, Cloudflare Workers, Docker, GitHub Actions
-
-## GitHub activity
+<p align="center">
+  <img src="assets/stack-languages.svg" width="272" alt="Languages: TypeScript, JavaScript, Python, Rust, Swift" />
+  <img src="assets/stack-frontend.svg" width="272" alt="Frontend: React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI" />
+  <img src="assets/stack-backend.svg" width="272" alt="Backend: Node.js, Express, REST, GraphQL, WebSockets" />
+  <img src="assets/stack-ai.svg" width="272" alt="AI: agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude" />
+  <img src="assets/stack-data.svg" width="272" alt="Data: PostgreSQL, MongoDB, Redis, Supabase, SQLite" />
+  <img src="assets/stack-cloud.svg" width="272" alt="Cloud and tools: AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright" />
+</p>
 
 <img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, one tower per day" />
 
 <!-- claude-tokens:start -->
 <!-- claude-tokens:end -->
+
+<details>
+<summary>Prefer plain text? Read it all here</summary>
+
+**Projects**
+
+- **[Ella](https://heyyella.com)** talks in Hindi and English, summarises Gmail and drafts replies, points things out on your screen, and controls Mac apps.
+- **[PaperX](https://www.paperx.xyz)** gives you ₹10 lakh of virtual money, live NSE and BSE data, and an AI mentor that reviews your trades.
+- **[ReviewIQ](https://www.reviewiq.tech)** reads a pull request in context using vector embeddings, then flags issues and suggests fixes.
+- **[Notifyrr](https://www.notifyrr.xyz)** watches webpages for price drops, tickets and new jobs, using Playwright and Gemini.
+
+**Experience**
+
+- **Full Stack Engineer, RedCircle**, Dec 2025 to Dec 2026. Built a platform that turns Reddit and X posts into tradable tokens on Solana, from token creation and trading to the APIs behind it.
+- **Full Stack Engineer, AdsFlicker**, Nov 2024 to Nov 2025. Built campaign management, tracking and reporting for an ad platform, plus AI ad copy suggestions and performance summaries.
+- **Full Stack Intern, AshnaAI**, May 2024 to Oct 2024. Built the platform UI in Next.js and TypeScript with reusable components and REST APIs.
+- **B.Tech in Information Technology**, Noida Institute of Engineering and Technology, graduating May 2027.
+
+**Stack**
+
+- **Languages:** TypeScript, JavaScript, Python, Rust, Swift
+- **Frontend:** React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI
+- **Backend:** Node.js, Express, REST, GraphQL, WebSockets
+- **AI:** agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude
+- **Data:** PostgreSQL, MongoDB, Redis, Supabase, SQLite
+- **Cloud and tools:** AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright
+
+</details>

@@ -67,8 +67,6 @@ writeFileSync(new URL('assets/claude-tokens.svg', root), tokensPanel(sorted))
 
 const total = short(Object.values(sorted).reduce((t, v) => t + sum(v), 0))
 const section = `
-## Claude tokens burned
-
 <img src="assets/claude-tokens.svg" width="100%" alt="${total} tokens used with Claude Code, one tower per day" />
 
 <sub>Counted from my own Claude Code logs by <a href="scripts/claude-tokens.mjs">this script</a>. Cached context is included.</sub>

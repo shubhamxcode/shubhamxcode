@@ -1,27 +1,7 @@
 // Draws the pictures that do not change by themselves: the header, project cards and link keys.
 //   node scripts/art.mjs
-import { mkdirSync, writeFileSync } from 'node:fs'
 import { C, measure, mix, n, poly, pts, svg, text, textPath } from './lib/draw.mjs'
-
-const out = new URL('../assets/', import.meta.url)
-mkdirSync(out, { recursive: true })
-const save = (name, markup) => writeFileSync(new URL(name, out), markup)
-
-const TAU = Math.PI * 2
-const PHI = (1 + Math.sqrt(5)) / 2
-const norm = (v) => v.map((x) => x / Math.hypot(...v))
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
-const sub = (a, b) => a.map((x, i) => x - b[i])
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]
-const rotate = (v, axis, angle) => {
-  const c = Math.cos(angle)
-  const s = Math.sin(angle)
-  const x = cross(axis, v)
-  const d = dot(axis, v) * (1 - c)
-  return v.map((e, i) => e * c + x[i] * s + axis[i] * d)
-}
-const anim = (attr, values, dur, extra = '') =>
-  `<animate attributeName="${attr}" dur="${dur}s" repeatCount="indefinite" values="${values.join(';')}"${extra}/>`
+import { PHI, TAU, anim, box, cross, dot, iso, key, norm, rotate, save, sub } from './lib/three.mjs'
 
 // ---------------------------------------------------------------- header
 
@@ -159,18 +139,6 @@ function card(name, line, stack, hue, art, label) {
   return svg(520, 370, body, { label, defs })
 }
 
-// Isometric helper: x runs right and down, y runs left and down, z runs up.
-const iso = (ox, oy, s) => (x, y, z = 0) => [ox + (x - y) * s * 0.866, oy + (x + y) * s * 0.5 - z * s]
-
-function box(p, [x, y, z], [w, d, h], color, extra = '') {
-  const [x1, y1, z1] = [x + w, y + d, z + h]
-  return (
-    poly([p(x, y1, z), p(x1, y1, z), p(x1, y1, z1), p(x, y1, z1)], mix(color, C.bg, 0.45), extra) +
-    poly([p(x1, y, z), p(x1, y1, z), p(x1, y1, z1), p(x1, y, z1)], mix(color, C.bg, 0.66), extra) +
-    poly([p(x, y, z1), p(x1, y, z1), p(x1, y1, z1), p(x, y1, z1)], color, extra)
-  )
-}
-
 // Ella is a voice, so she is a sphere made of sound.
 function ella() {
   const [cx, cy, R] = [352, 128, 92]
@@ -289,20 +257,6 @@ function notifyrr() {
       `</ellipse>`
   }
   return card('Notifyrr', 'Tells you when a webpage changes', 'Next.js, TypeScript, Playwright, Gemini, PostgreSQL', C.amber, art, 'Notifyrr, AI powered website monitoring')
-}
-
-// ---------------------------------------------------------------- link keys
-
-function key(label, color) {
-  const w = Math.round(measure(label, 24, 'display') + 52)
-  const side = mix(color, '#000000', 0.45)
-  const top =
-    `<g><animateTransform attributeName="transform" type="translate" dur="7s" begin="${label.length * 0.37}s" repeatCount="indefinite" values="0 0;0 0;0 6;0 0;0 0" keyTimes="0;.9;.93;.97;1"/>` +
-    `<rect x="2" y="2" width="${w - 4}" height="46" rx="11" fill="${color}" stroke="${side}" stroke-width="1.5"/>` +
-    `<rect x="7" y="5" width="${w - 14}" height="36" rx="8" fill="#ffffff" fill-opacity=".22"/>` +
-    text(label, w / 2, 32, 24, '#0b0d10', { face: 'display', anchor: 'middle' }) +
-    `</g>`
-  return svg(w, 60, `<rect x="2" y="11" width="${w - 4}" height="47" rx="12" fill="${side}"/>` + top, { label, frame: false })
 }
 
 save('header.svg', header())
