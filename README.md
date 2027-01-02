@@ -1,25 +1,37 @@
-<img src="assets/header.svg" width="100%" alt="Shubham Varshney, Full Stack and AI Engineer" />
+<a href="https://shubhamxcode.github.io/shubhamxcode/play/"><img src="assets/world.webp" width="100%" alt="Shubham Varshney's world: floating islands for every job and product, with Shubham and Ella standing on the first one" /></a>
 
 <p align="center">
-  <a href="https://shubhamxcode.me"><img src="assets/key-portfolio.svg" height="50" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shubhamxcode"><img src="assets/key-linkedin.svg" height="50" alt="LinkedIn" /></a>
-  <a href="https://x.com/shubhamXcode"><img src="assets/key-x.svg" height="50" alt="X" /></a>
-  <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/key-email.svg" height="50" alt="Email" /></a>
+  <a href="https://shubhamxcode.github.io/shubhamxcode/play/"><img src="assets/play.svg" height="96" alt="Play the game" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/fact-years.svg" width="272" alt="2.5+ years building full stack and AI products" />
-  <a href="https://heyyella.com"><img src="assets/fact-now.svg" width="272" alt="Ella is what I am building now, a voice assistant for macOS" /></a>
-  <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/fact-open.svg" width="272" alt="Open to full time full stack and AI roles" /></a>
+  <a href="https://shubhamxcode.me"><img src="assets/key-portfolio.svg" height="48" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shubhamxcode"><img src="assets/key-linkedin.svg" height="48" alt="LinkedIn" /></a>
+  <a href="https://x.com/shubhamXcode"><img src="assets/key-x.svg" height="48" alt="X" /></a>
+  <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/key-email.svg" height="48" alt="Email" /></a>
 </p>
 
-<img src="assets/title-projects.svg" width="100%" alt="Projects" />
+<p align="center">
+  <img src="assets/player.svg" width="410" alt="Shubham as a game character, with Ella floating beside him" />
+  <img src="assets/stats.svg" width="410" alt="Shubham Varshney, Full Stack and AI Engineer. 2.5+ years of experience. Building Ella, studying B.Tech in IT, open to full time full stack and AI roles." />
+</p>
+
+<img src="assets/title-quests.svg" width="100%" alt="Quests: where I have worked" />
 
 <p align="center">
-  <a href="https://heyyella.com"><img src="assets/ella.svg" width="410" alt="Ella, a voice assistant for macOS" /></a>
-  <a href="https://www.paperx.xyz"><img src="assets/paperx.svg" width="410" alt="PaperX, paper trading for Indian markets" /></a>
-  <a href="https://www.reviewiq.tech"><img src="assets/reviewiq.svg" width="410" alt="ReviewIQ, AI review for GitHub pull requests" /></a>
-  <a href="https://www.notifyrr.xyz"><img src="assets/notifyrr.svg" width="410" alt="Notifyrr, AI powered website monitoring" /></a>
+  <a href="https://www.redcircle.lol/home"><img src="assets/quest-redcircle.svg" width="410" alt="RedCircle, Full Stack Engineer, Dec 2025 to Dec 2026" /></a>
+  <a href="https://adsflicker.com"><img src="assets/quest-adsflicker.svg" width="410" alt="AdsFlicker, Full Stack Engineer, Nov 2024 to Nov 2025" /></a>
+  <a href="https://www.ashna.ai"><img src="assets/quest-ashnaai.svg" width="410" alt="AshnaAI, Full Stack Intern, May 2024 to Oct 2024" /></a>
+  <img src="assets/quest-college.svg" width="410" alt="B.Tech in Information Technology, Noida Institute of Engineering and Technology, graduating May 2027" />
+</p>
+
+<img src="assets/title-built.svg" width="100%" alt="Things I built" />
+
+<p align="center">
+  <a href="https://heyyella.com"><img src="assets/built-ella.svg" width="410" alt="Ella, a voice assistant for macOS" /></a>
+  <a href="https://www.paperx.xyz"><img src="assets/built-paperx.svg" width="410" alt="PaperX, paper trading for Indian markets" /></a>
+  <a href="https://www.reviewiq.tech"><img src="assets/built-reviewiq.svg" width="410" alt="ReviewIQ, AI review for GitHub pull requests" /></a>
+  <a href="https://www.notifyrr.xyz"><img src="assets/built-notifyrr.svg" width="410" alt="Notifyrr, AI powered website monitoring" /></a>
 </p>
 
 <p align="center">
@@ -28,27 +40,22 @@
   <a href="https://github.com/shubhamxcode/Notifyrr"><img src="assets/key-code-notifyrr.svg" height="44" alt="Notifyrr code" /></a>
 </p>
 
-<img src="assets/experience.svg" width="100%" alt="Experience: AshnaAI, then AdsFlicker, then RedCircle" />
+<img src="assets/title-inventory.svg" width="100%" alt="Inventory: tools I use" />
 
 <p align="center">
-  <a href="https://www.redcircle.lol/home"><img src="assets/job-redcircle.svg" width="410" alt="RedCircle, Full Stack Engineer, Dec 2025 to Dec 2026" /></a>
-  <a href="https://adsflicker.com"><img src="assets/job-adsflicker.svg" width="410" alt="AdsFlicker, Full Stack Engineer, Nov 2024 to Nov 2025" /></a>
-  <a href="https://www.ashna.ai"><img src="assets/job-ashnaai.svg" width="410" alt="AshnaAI, Full Stack Intern, May 2024 to Oct 2024" /></a>
-  <img src="assets/degree.svg" width="410" alt="B.Tech in Information Technology, Noida Institute of Engineering and Technology, graduating May 2027" />
+  <img src="assets/bag-languages.svg" width="272" alt="Languages: TypeScript, JavaScript, Python, Rust, Swift" />
+  <img src="assets/bag-frontend.svg" width="272" alt="Frontend: React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI" />
+  <img src="assets/bag-backend.svg" width="272" alt="Backend: Node.js, Express, REST, GraphQL, WebSockets" />
+  <img src="assets/bag-ai.svg" width="272" alt="AI: agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude" />
+  <img src="assets/bag-data.svg" width="272" alt="Data: PostgreSQL, MongoDB, Redis, Supabase, SQLite" />
+  <img src="assets/bag-cloud.svg" width="272" alt="Cloud and tools: AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright" />
 </p>
 
-<img src="assets/title-stack.svg" width="100%" alt="Stack" />
+<img src="assets/title-bonus.svg" width="100%" alt="Bonus level: my last year on GitHub" />
 
 <p align="center">
-  <img src="assets/stack-languages.svg" width="272" alt="Languages: TypeScript, JavaScript, Python, Rust, Swift" />
-  <img src="assets/stack-frontend.svg" width="272" alt="Frontend: React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI" />
-  <img src="assets/stack-backend.svg" width="272" alt="Backend: Node.js, Express, REST, GraphQL, WebSockets" />
-  <img src="assets/stack-ai.svg" width="272" alt="AI: agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude" />
-  <img src="assets/stack-data.svg" width="272" alt="Data: PostgreSQL, MongoDB, Redis, Supabase, SQLite" />
-  <img src="assets/stack-cloud.svg" width="272" alt="Cloud and tools: AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright" />
+  <img src="https://raw.githubusercontent.com/shubhamxcode/shubhamxcode/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake eating a year of GitHub contributions" />
 </p>
-
-<img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, one tower per day" />
 
 <!-- claude-tokens:start -->
 <!-- claude-tokens:end -->

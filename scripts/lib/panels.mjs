@@ -1,24 +1,6 @@
-// The two live panels: GitHub contributions and Claude tokens.
+// The Claude tokens panel.
 import { C, svg, text } from './draw.mjs'
 import { fillDays, prettyDate, skyline } from './skyline.mjs'
-
-export function contributionsPanel(days, total) {
-  const best = days.reduce((a, b) => (b.value > a.value ? b : a))
-  const count = total.toLocaleString('en-US')
-  const body =
-    text(count, 38, 104, 92, C.lime, { face: 'display', track: -2 }) +
-    text('contributions in the last year', 42, 140, 24, C.text) +
-    text(`Busiest day: ${best.value} on ${prettyDate(best.date)}`, 42, 170, 19, C.muted) +
-    skyline(days, {
-      right: 976,
-      bottom: 455,
-      maxWidth: 950,
-      maxTower: 150,
-      hue: C.lime,
-      label: (s, x, y, size) => text(s, x, y, size, C.muted),
-    })
-  return svg(1000, 500, body, { label: `3D skyline of ${count} GitHub contributions in the last year` })
-}
 
 export const short = (v) => {
   for (const [size, unit] of [[1e12, 'T'], [1e9, 'B'], [1e6, 'M'], [1e3, 'K']]) {
