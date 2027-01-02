@@ -24,9 +24,9 @@ jobs:
       - run: node scripts/contributions.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Save the picture if it changed
+      - name: Save the numbers if they changed
         run: |
-          git add assets/contributions.svg
+          git add assets/contributions.svg play/contributions.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
