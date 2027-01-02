@@ -1,89 +1,66 @@
-<a href="https://shubhamxcode.github.io/shubhamxcode/play/"><img src="assets/world.webp" width="100%" alt="Shubham Varshney's world: floating islands for every job and product, with Shubham and Ella standing on the first one" /></a>
+<div align="center">
 
-<p align="center">
-  <a href="https://shubhamxcode.github.io/shubhamxcode/play/"><img src="assets/play.svg" height="96" alt="Play the game" /></a>
-</p>
+<img src="assets/header.svg" width="100%" alt="Shubham Varshney, Full Stack Engineer" />
 
-<p align="center">
-  <a href="https://shubhamxcode.me"><img src="assets/key-portfolio.svg" height="48" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shubhamxcode"><img src="assets/key-linkedin.svg" height="48" alt="LinkedIn" /></a>
-  <a href="https://x.com/shubhamXcode"><img src="assets/key-x.svg" height="48" alt="X" /></a>
-  <a href="mailto:shubh.varshneycode@gmail.com"><img src="assets/key-email.svg" height="48" alt="Email" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=I+build+products+end+to+end;Real-time+systems+and+clean+APIs;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Open+to+full-time+roles" alt="Typing animation" />
 
-<p align="center">
-  <img src="assets/player.svg" width="410" alt="Shubham as a game character, with Ella floating beside him" />
-  <img src="assets/stats.svg" width="410" alt="Shubham Varshney, Full Stack and AI Engineer. 2.5+ years of experience. Building Ella, studying B.Tech in IT, open to full time full stack and AI roles." />
-</p>
+<br/><br/>
 
-<img src="assets/title-quests.svg" width="100%" alt="Quests: where I have worked" />
+<a href="https://www.shubhamxcode.me"><img src="https://img.shields.io/badge/Portfolio-shubhamxcode.me-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/shubhamxcode/"><img src="https://img.shields.io/badge/LinkedIn-shubhamxcode-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/shubhamXcode"><img src="https://img.shields.io/badge/X-@shubhamXcode-111827?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:shubh.varshneycode@gmail.com"><img src="https://img.shields.io/badge/Email-shubh.varshneycode@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<p align="center">
-  <a href="https://www.redcircle.lol/home"><img src="assets/quest-redcircle.svg" width="410" alt="RedCircle, Full Stack Engineer, Dec 2025 to Dec 2026" /></a>
-  <a href="https://adsflicker.com"><img src="assets/quest-adsflicker.svg" width="410" alt="AdsFlicker, Full Stack Engineer, Nov 2024 to Nov 2025" /></a>
-  <a href="https://www.ashna.ai"><img src="assets/quest-ashnaai.svg" width="410" alt="AshnaAI, Full Stack Intern, May 2024 to Oct 2024" /></a>
-  <img src="assets/quest-college.svg" width="410" alt="B.Tech in Information Technology, Noida Institute of Engineering and Technology, graduating May 2027" />
-</p>
+</div>
 
-<img src="assets/title-built.svg" width="100%" alt="Things I built" />
+<img src="assets/divider.svg" width="100%" />
 
-<p align="center">
-  <a href="https://heyyella.com"><img src="assets/built-ella.svg" width="410" alt="Ella, a voice assistant for macOS" /></a>
-  <a href="https://www.paperx.xyz"><img src="assets/built-paperx.svg" width="410" alt="PaperX, paper trading for Indian markets" /></a>
-  <a href="https://www.reviewiq.tech"><img src="assets/built-reviewiq.svg" width="410" alt="ReviewIQ, AI review for GitHub pull requests" /></a>
-  <a href="https://www.notifyrr.xyz"><img src="assets/built-notifyrr.svg" width="410" alt="Notifyrr, AI powered website monitoring" /></a>
-</p>
+## About
 
-<p align="center">
-  <a href="https://github.com/shubhamxcode/paperx"><img src="assets/key-code-paperx.svg" height="44" alt="PaperX code" /></a>
-  <a href="https://github.com/shubhamxcode/ReviewIQ"><img src="assets/key-code-reviewiq.svg" height="44" alt="ReviewIQ code" /></a>
-  <a href="https://github.com/shubhamxcode/Notifyrr"><img src="assets/key-code-notifyrr.svg" height="44" alt="Notifyrr code" /></a>
-</p>
+Full stack engineer based in India with 2.5 years of experience shipping web products end to end. I work mostly with React, Next.js, Node.js, TypeScript and PostgreSQL, and I care about clean APIs, fast interfaces and code that is easy to maintain. Previously worked at RedCircle, AdsFlicker and AshnaAI.
 
-<img src="assets/title-inventory.svg" width="100%" alt="Inventory: tools I use" />
+Currently building PaperX and [Ella](https://heyyella.com), a macOS voice assistant that understands what's on your screen and takes over boring tasks for you. Open to full-time Full Stack, Frontend and Backend roles.
 
-<p align="center">
-  <img src="assets/bag-languages.svg" width="272" alt="Languages: TypeScript, JavaScript, Python, Rust, Swift" />
-  <img src="assets/bag-frontend.svg" width="272" alt="Frontend: React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI" />
-  <img src="assets/bag-backend.svg" width="272" alt="Backend: Node.js, Express, REST, GraphQL, WebSockets" />
-  <img src="assets/bag-ai.svg" width="272" alt="AI: agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude" />
-  <img src="assets/bag-data.svg" width="272" alt="Data: PostgreSQL, MongoDB, Redis, Supabase, SQLite" />
-  <img src="assets/bag-cloud.svg" width="272" alt="Cloud and tools: AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright" />
-</p>
+## Projects
 
-<img src="assets/title-bonus.svg" width="100%" alt="Bonus level: my last year on GitHub" />
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://heyyella.com"><img src="assets/card-ella.svg" width="480" alt="Ella, a macOS voice assistant that understands what's on your screen and takes over boring tasks for you" /></a></td>
+    <td><a href="https://www.paperx.xyz"><img src="assets/card-paperx.svg" width="480" alt="PaperX" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://notifyrr.xyz"><img src="assets/card-notifyr.svg" width="480" alt="Notifyr" /></a></td>
+    <td><a href="https://www.reviewiq.tech"><img src="assets/card-reviewiq.svg" width="480" alt="ReviewIQ" /></a></td>
+  </tr>
+</table>
+</div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shubhamxcode/shubhamxcode/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake eating a year of GitHub contributions" />
-</p>
+## Stack
 
-<!-- claude-tokens:start -->
-<!-- claude-tokens:end -->
+<img src="assets/stack.svg" width="100%" alt="Tech stack" />
 
-<details>
-<summary>Prefer plain text? Read it all here</summary>
+## GitHub activity
 
-**Projects**
+<div align="center">
 
-- **[Ella](https://heyyella.com)** talks in Hindi and English, summarises Gmail and drafts replies, points things out on your screen, and controls Mac apps.
-- **[PaperX](https://www.paperx.xyz)** gives you ₹10 lakh of virtual money, live NSE and BSE data, and an AI mentor that reviews your trades.
-- **[ReviewIQ](https://www.reviewiq.tech)** reads a pull request in context using vector embeddings, then flags issues and suggests fixes.
-- **[Notifyrr](https://www.notifyrr.xyz)** watches webpages for price drops, tickets and new jobs, using Playwright and Gemini.
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shubhamxcode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamxcode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-**Experience**
+<img src="https://streak-stats.demolab.com?user=shubhamxcode&theme=tokyonight&hide_border=true&background=0d1117" />
 
-- **Full Stack Engineer, RedCircle**, Dec 2025 to Dec 2026. Built a platform that turns Reddit and X posts into tradable tokens on Solana, from token creation and trading to the APIs behind it.
-- **Full Stack Engineer, AdsFlicker**, Nov 2024 to Nov 2025. Built campaign management, tracking and reporting for an ad platform, plus AI ad copy suggestions and performance summaries.
-- **Full Stack Intern, AshnaAI**, May 2024 to Oct 2024. Built the platform UI in Next.js and TypeScript with reusable components and REST APIs.
-- **B.Tech in Information Technology**, Noida Institute of Engineering and Technology, graduating May 2027.
+</div>
 
-**Stack**
+## Contribution snake
 
-- **Languages:** TypeScript, JavaScript, Python, Rust, Swift
-- **Frontend:** React, Next.js, Redux, TanStack Query, Tailwind CSS, SwiftUI
-- **Backend:** Node.js, Express, REST, GraphQL, WebSockets
-- **AI:** agents, tool calling, RAG, pgvector, vision and voice, Gemini, Claude
-- **Data:** PostgreSQL, MongoDB, Redis, Supabase, SQLite
-- **Cloud and tools:** AWS, Cloudflare Workers, Docker, GitHub Actions, Playwright
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shubhamxcode/shubhamxcode/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+</div>
 
-</details>
+<img src="assets/divider.svg" width="100%" />
+
+## Contact
+
+Looking for a full-time Full Stack role. Also open to freelance work: websites, APIs and dashboards.
+
+Email: shubh.varshneycode@gmail.com
