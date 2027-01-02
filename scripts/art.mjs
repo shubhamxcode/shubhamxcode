@@ -1,6 +1,7 @@
 // Draws the pictures that do not change by themselves: the header, project cards and link keys.
 //   node scripts/art.mjs
 import { C, measure, mix, n, poly, pts, svg, text, textPath } from './lib/draw.mjs'
+import { ellaHead } from './lib/ella.mjs'
 import { PHI, TAU, anim, box, cross, dot, iso, key, norm, rotate, save, sub } from './lib/three.mjs'
 
 // ---------------------------------------------------------------- header
@@ -139,28 +140,8 @@ function card(name, line, stack, hue, art, label) {
   return svg(520, 370, body, { label, defs })
 }
 
-// Ella is a voice, so she is a sphere made of sound.
 function ella() {
-  const [cx, cy, R] = [352, 128, 92]
-  const rings = 17
-  const dur = 4
-  let art = ''
-  for (let i = 0; i < rings; i++) {
-    const lat = ((i + 0.5) / rings - 0.5) * Math.PI
-    const r = Math.cos(lat) * R
-    const y = cy + Math.sin(lat) * R * 0.94
-    const wave = [0, 1, 2, 3, 4, 5, 6, 7, 8].map((k) => {
-      const a = (k / 8) * TAU
-      return 1 + 0.13 * Math.sin(a + i * 0.75) + 0.07 * Math.sin(2 * a - i * 1.3)
-    })
-    const color = mix(C.violet, '#ff9d5c', (i / (rings - 1)) ** 1.6)
-    art +=
-      `<ellipse cx="${cx}" cy="${n(y)}" rx="${n(r * wave[0])}" ry="${n(r * 0.3 * wave[0])}" fill="${color}" fill-opacity=".07" stroke="${color}" stroke-width="2.4">` +
-      anim('rx', wave.map((w) => n(r * w)), dur) +
-      anim('ry', wave.map((w) => n(r * 0.3 * w)), dur) +
-      `</ellipse>`
-  }
-  return card('Ella', 'Voice assistant for macOS that sees your screen', 'Swift, SwiftUI, Gemini, Cloudflare Workers, Supabase', C.violet, art, 'Ella, a voice assistant for macOS')
+  return card('Ella', 'Voice assistant for macOS that sees your screen', 'Swift, SwiftUI, Gemini, Cloudflare Workers, Supabase', C.violet, ellaHead(360, 128, 160, { rings: true }), 'Ella, a voice assistant for macOS')
 }
 
 function paperx() {

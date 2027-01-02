@@ -1,6 +1,7 @@
 // Draws the facts, section titles, work history and stack as 3D scenes.
 //   node scripts/sections.mjs
 import { C, mix, n, poly, pts, svg, text } from './lib/draw.mjs'
+import { ellaHead } from './lib/ella.mjs'
 import { anim, box, extrude, iso, key, save, slab, spinningCube } from './lib/three.mjs'
 
 const INK = '#0b0d10'
@@ -11,10 +12,10 @@ const fade = (values, times, dur, begin = 0) =>
 
 // ---------------------------------------------------------------- facts
 
-function fact(value, lines, color, id) {
+function fact(value, lines, color, id, art = spinningCube(336, 66, 23, color, 5)) {
   const body =
     `<circle cx="336" cy="62" r="120" fill="url(#g)"/>` +
-    spinningCube(336, 66, 23, color, 5) +
+    art +
     extrude(value, 28, 128, 92, color, { id, track: -2, depth: 13 }) +
     lines.map((l, i) => text(l, 30, 184 + i * 30, 25, C.text)).join('')
   return svg(400, 240, body, { label: `${value} ${lines.join(' ')}`, defs: glow(color) })
@@ -23,7 +24,7 @@ const glow = (color, id = 'g') =>
   `<radialGradient id="${id}"><stop offset="0" stop-color="${color}" stop-opacity=".2"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`
 
 save('fact-years.svg', fact('2.5+', ['years building full stack', 'and AI products'], C.lime, 'f1'))
-save('fact-now.svg', fact('Ella', ['is what I am building now,', 'a voice assistant for macOS'], C.violet, 'f2'))
+save('fact-now.svg', fact('Ella', ['is what I am building now,', 'a voice assistant for macOS'], C.violet, 'f2', ellaHead(322, 76, 78)))
 save('fact-open.svg', fact('Open', ['to full time full stack', 'and AI roles'], C.coral, 'f3'))
 
 // ---------------------------------------------------------------- section titles
