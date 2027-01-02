@@ -44,9 +44,6 @@ Currently building PaperX and [Ella](https://heyyella.com), a macOS voice assist
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shubhamxcode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamxcode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
 <img src="https://streak-stats.demolab.com?user=shubhamxcode&theme=tokyonight&hide_border=true&background=0d1117" />
 
 </div>
